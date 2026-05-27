@@ -1,0 +1,10 @@
+scikit-learn
+fastapi
+pydantic
+uvicorn
+pandas
+joblib
+sqlalchemy
+psycopg2-binary
+pytest
+httpx
